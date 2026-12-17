@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Infinity Cart</title>
+
+    <link rel="stylesheet" href="pro.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>INFINITY <span>CART</span></h1>
+
+        <div class="cart-icon">
+            🛒 Cart <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h2>UNLIMITED <span>INFINITY</span></h2>
+
+        <p>Welcome to Infinite Store</p>
+
+        <button onclick="scrollToProducts()">
+            Explore Products
+        </button>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="products" id="products">
+
+        <h2>COLLECTION</h2>
+
+        <div class="product-container">
+
+            <!-- PRODUCT 1 -->
+            <div class="product">
+                <div class="emoji">💜</div>
+
+                <h3>Purple Hollow Keychain</h3>
+
+                <p>₹299</p>
+
+                <button onclick="addToCart(1)">
+                    Add to Cart +
+                </button>
+            </div>
+
+            <!-- PRODUCT 2 -->
+            <div class="product">
+                <div class="emoji">🖼️</div>
+
+                <h3>Infinity Poster</h3>
+
+                <p>₹399</p>
+
+                <button onclick="addToCart(2)">
+                    Add to Cart +
+                </button>
+            </div>
+
+            <!-- PRODUCT 3 -->
+            <div class="product">
+                <div class="emoji">📿</div>
+
+                <h3> Bracelet</h3>
+
+                <p>₹599</p>
+
+                <button onclick="addToCart(3)">
+                    Add to Cart +
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CART SECTION -->
+    <section class="cart-section">
+
+        <h2>YOUR SHOPPING CART</h2>
+
+        <div id="cart-items">
+            <p class="empty">Your cart is empty!</p>
+        </div>
+
+        <div class="total">
+
+            <h3>
+                Total: ₹<span id="total">0</span>
+            </h3>
+
+            <button onclick="checkout()">
+                Checkout
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>INFINITY CART</h3>
+
+        <p>Throughout Heaven and Earth, I Alone Am The Shopping One.</p>
+
+        <p>Designed with ❤️ | Gojo Edition</p>
+    </footer>
+
+    <script src="pro.js"></script>
+
+</body>
+
+</html>
